@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
+        "title": "Sınavlarda Uyulması Gereken Kurallar Hakkında Duyuru",
+        "date": "15 Kasım",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-sinav-programlarindaki-degisiklikler",
         "title": "2026-2027 Güz Yarıyılı Sınav Programlarındaki Değişiklikler",
         "date": "14 Kasım",
@@ -14,16 +21,10 @@
         "date": "07 Kasım",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-yaz-stajlari-mulakatlari",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinav-haftasi-calisma-alani-kullanimi-hakkinda",
-        "title": "Sınav Haftası Çalışma Alanı Kullanımı Hakkında",
-        "date": "06 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinav-haftasi-calisma-alani-kullanimi-hakkinda",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-sinav-programlarindaki-degisiklikler",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-yaz-stajlari-mulakatlari",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinav-haftasi-calisma-alani-kullanimi-hakkinda",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersine-eski-ogrenciler-yazilabilir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danismanlik-secimi-basvurulari-26-27-guz",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/4sinif-teknik-secmelilerde-acik-olan-dersler",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/lift-up-sanayi-odakli-lisans-bitirme-projeleri-basvurulari",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/5sinif-ve-uzeri-ogrenciler-icin-4sinif-bilgisayar-lab-secmeli-secimi"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/lift-up-sanayi-odakli-lisans-bitirme-projeleri-basvurulari"
     ]
   }
 }
