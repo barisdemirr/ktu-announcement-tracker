@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
+        "title": "Mikroişlemci Lab. Mikroişlemci ile Tamsayı Kök Hesaplama Deneyi bu hafta işlenmeyecektir",
+        "date": "25 Kasım",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
         "title": "Sınavlarda Uyulması Gereken Kurallar Hakkında Duyuru",
         "date": "15 Kasım",
@@ -14,16 +21,10 @@
         "date": "14 Kasım",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-sinav-programlarindaki-degisiklikler",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-yaz-stajlari-mulakatlari",
-        "title": "2026 Yaz Stajları Mülakatları",
-        "date": "07 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-yaz-stajlari-mulakatlari",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-sinav-programlarindaki-degisiklikler",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-yaz-stajlari-mulakatlari",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-b-vematematik-i-a-derslikleri-guncellenmistir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersine-eski-ogrenciler-yazilabilir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danismanlik-secimi-basvurulari-26-27-guz",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/4sinif-teknik-secmelilerde-acik-olan-dersler",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/lift-up-sanayi-odakli-lisans-bitirme-projeleri-basvurulari"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/4sinif-teknik-secmelilerde-acik-olan-dersler"
     ]
   }
 }
