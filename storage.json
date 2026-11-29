@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
+        "title": "Prof. Dr. Mohamed Lamine Talbi Tarafından Bölümümüzde Verilecek Seminer Hakkında",
+        "date": "29 Kasım",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
         "title": "2026-2027 Akademik Yılı Staj Bilgilendirme Toplantısı",
         "date": "26 Kasım",
@@ -14,16 +21,10 @@
         "date": "25 Kasım",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
-        "title": "Sınavlarda Uyulması Gereken Kurallar Hakkında Duyuru",
-        "date": "15 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-laboratuvari-yariyil-plani-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/yaz-stajlari-icin-defter-teslimi-ve-staj-sonlandirma-islemleri-hakkinda-Ow",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-b-vematematik-i-a-derslikleri-guncellenmistir",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersine-eski-ogrenciler-yazilabilir",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danismanlik-secimi-basvurulari-26-27-guz"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersine-eski-ogrenciler-yazilabilir"
     ]
   }
 }
