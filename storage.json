@@ -2,10 +2,10 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
-        "title": "Prof. Dr. Mohamed Lamine Talbi Tarafından Bölümümüzde Verilecek Seminer Hakkında",
-        "date": "29 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
+        "title": "Staj Sonuçlarının Transkripte İşlenmesi Hakkında Duyuru",
+        "date": "30 Kasım",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
         "department": "Bilgisayar Mühendisliği"
       },
       {
@@ -16,16 +16,19 @@
         "department": "Bilgisayar Mühendisliği"
       },
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
-        "title": "Mikroişlemci Lab. Mikroişlemci ile Tamsayı Kök Hesaplama Deneyi bu hafta işlenmeyecektir",
-        "date": "25 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
+        "title": "Sayı Teorisi Ödevi Hakkında",
+        "date": "30 Kasım",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
         "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
+      "https://www.ktu.edu.tr/fbebilgisayar/duyuru/bilgisayar-muhendisligi-lisansustu-seminer-sunumlari-hakkinda",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/prof-dr-mohamed-lamine-talbi-tarafindan-bolumumuzde-verilecek-seminer-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-lab-mikroislemci-ile-tamsayi-kok-hesaplama-deneyi-bu-hafta-islenmeyecektir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinavlarda-uyulmasi-gereken-kurallar-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-sinav-programlarindaki-degisiklikler",
@@ -60,10 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/matematik-i-dersi-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/ayrik-matematik-ve-yapay-zeka-dersleri-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-laboratuvari-yariyil-plani-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-laboratuvari-yariyil-plani-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/yaz-stajlari-icin-defter-teslimi-ve-staj-sonlandirma-islemleri-hakkinda-Ow",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-b-vematematik-i-a-derslikleri-guncellenmistir",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersine-eski-ogrenciler-yazilabilir"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-laboratuvari-yariyil-plani-hakkinda"
     ]
   }
 }
