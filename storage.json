@@ -2,28 +2,31 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
-        "title": "Staj Sonuçlarının Transkripte İşlenmesi Hakkında Duyuru",
-        "date": "30 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
+        "title": "4 Aralık Siber Güvenlik Laboratuvarı Dersinin Ertelenmesi",
+        "date": "03 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
         "department": "Bilgisayar Mühendisliği"
       },
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
-        "title": "2026-2027 Akademik Yılı Staj Bilgilendirme Toplantısı",
-        "date": "26 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
+        "title": "Mikroişlemci ile Tamsayı Kök Hesaplama A7 Grubu Telafi Deneyi",
+        "date": "03 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
         "department": "Bilgisayar Mühendisliği"
       },
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
-        "title": "Sayı Teorisi Ödevi Hakkında",
-        "date": "30 Kasım",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/ats-uyumlu-cv-hazirlama-ve-linkedin-profesyonel-ve-etkin-kullanimi-egitimi",
+        "title": "ATS Uyumlu CV Hazırlama ve LinkedIn Profesyonel ve Etkin Kullanımı Eğitimi",
+        "date": "03 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/ats-uyumlu-cv-hazirlama-ve-linkedin-profesyonel-ve-etkin-kullanimi-egitimi",
         "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/ats-uyumlu-cv-hazirlama-ve-linkedin-profesyonel-ve-etkin-kullanimi-egitimi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-sonuclarinin-transkripte-islenmesi-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-akademik-yili-staj-bilgilendirme-toplantisi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sayi-teorisi-odevi-hakkinda",
@@ -60,10 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/ders-programi-guncellenmistir-BJ",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-yariyil-plani-ilan-edilmistir-FD",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/ders-programi-guncellenmistir-ml",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/matematik-i-dersi-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/ayrik-matematik-ve-yapay-zeka-dersleri-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-laboratuvari-yariyil-plani-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-laboratuvari-yariyil-plani-hakkinda"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/matematik-i-dersi-hakkinda"
     ]
   }
 }
