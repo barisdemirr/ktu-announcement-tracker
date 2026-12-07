@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
+        "title": "Mühendislik Tasarımı/Bitirme Çalışması Tez Teslim ve Sunumu Hakkında",
+        "date": "07 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/8-aralik-sali-gunu-bazi-derslerin-ertelemesi-ve-codewave-etkinligi-hakkinda-duyuru",
         "title": "8 Aralık Salı Günü Bazı Derslerin Ertelemesi ve CODEWAVE Etkinliği Hakkında Duyuru",
         "date": "04 Aralık",
@@ -14,16 +21,10 @@
         "date": "03 Aralık",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
-        "title": "Mikroişlemci ile Tamsayı Kök Hesaplama A7 Grubu Telafi Deneyi",
-        "date": "03 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/8-aralik-sali-gunu-bazi-derslerin-ertelemesi-ve-codewave-etkinligi-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemci-ile-tamsayi-kok-hesaplama-a7-grubu-telafi-deneyi",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danisman-atamalari-ve-proje-plani-teslimi-hakkinda-Z5",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/fizik-i-dersinin-laboratuvar-programi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/ders-programi-guncellenmistir-BJ",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-yariyil-plani-ilan-edilmistir-FD",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/ders-programi-guncellenmistir-ml"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-yariyil-plani-ilan-edilmistir-FD"
     ]
   }
 }
