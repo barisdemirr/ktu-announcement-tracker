@@ -2,28 +2,31 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
-        "title": "Mühendislik Tasarımı/Bitirme Çalışması Tez Teslim ve Sunumu Hakkında",
-        "date": "07 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/teknoloji-yarismalari-ar-ge-kampi",
+        "title": "Teknoloji Yarışmaları AR-GE Kampı",
+        "date": "11 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/teknoloji-yarismalari-ar-ge-kampi",
         "department": "Bilgisayar Mühendisliği"
       },
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/8-aralik-sali-gunu-bazi-derslerin-ertelemesi-ve-codewave-etkinligi-hakkinda-duyuru",
-        "title": "8 Aralık Salı Günü Bazı Derslerin Ertelemesi ve CODEWAVE Etkinliği Hakkında Duyuru",
-        "date": "04 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/8-aralik-sali-gunu-bazi-derslerin-ertelemesi-ve-codewave-etkinligi-hakkinda-duyuru",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/com1003-programming-i-term-project",
+        "title": "COM1003 Programming-I Term Project",
+        "date": "11 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/com1003-programming-i-term-project",
         "department": "Bilgisayar Mühendisliği"
       },
       {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
-        "title": "4 Aralık Siber Güvenlik Laboratuvarı Dersinin Ertelenmesi",
-        "date": "03 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/ertelenen-siber-guvenlik-laboratuvari-ders-telafisi",
+        "title": "Ertelenen Siber Güvenlik Laboratuvarı Ders Telafisi",
+        "date": "11 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/ertelenen-siber-guvenlik-laboratuvari-ders-telafisi",
         "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/teknoloji-yarismalari-ar-ge-kampi",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/com1003-programming-i-term-project",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/ertelenen-siber-guvenlik-laboratuvari-ders-telafisi",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-tez-teslim-ve-sunumu-hakkinda-KF",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/8-aralik-sali-gunu-bazi-derslerin-ertelemesi-ve-codewave-etkinligi-hakkinda-duyuru",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/4-aralik-siber-guvenlik-laboratuvari-dersinin-ertelenmesi",
@@ -60,10 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemcilaboratuvari-yariyil-plani",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mhn4001-cok-disiplinli-muhendislik-uygulamalari-dersini-alan-ogrenciler-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-dilleri-proje-odevi-cv",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danisman-atamalari-ve-proje-plani-teslimi-hakkinda-Z5",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/fizik-i-dersinin-laboratuvar-programi",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/ders-programi-guncellenmistir-BJ",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-yariyil-plani-ilan-edilmistir-FD"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/muhendislik-tasarimi-bitirme-calismasi-danisman-atamalari-ve-proje-plani-teslimi-hakkinda-Z5"
     ]
   }
 }
