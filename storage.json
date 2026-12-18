@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
+        "title": "Donanım Tanımlama Ödevi - Savunma / Kontrol Duyurusu",
+        "date": "18 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersi-donem-projesi-hakkinda",
         "title": "Sinyaller ve Sistemler Dersi Dönem Projesi Hakkında",
         "date": "17 Aralık",
@@ -14,16 +21,10 @@
         "date": "15 Aralık",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/com2005-data-structures-term-project",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-laboratuvari-deney-telafi-programi",
-        "title": "Mikroişlemciler Laboratuvarı Deney Telafi Programı",
-        "date": "15 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-laboratuvari-deney-telafi-programi",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersi-donem-projesi-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/com2005-data-structures-term-project",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-laboratuvari-deney-telafi-programi",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/hazirlik-ve-birinci-sinif-ogrencilerin-dikkatine",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-a-dersi-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mesleki-ingilizce-dersi-odevleri-hakkinda-duyurular",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-labi-turev-ve-integral-alici-devreler-deneyi-foyu-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/siber-guvenlik-lab-yariyil-plani"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-labi-turev-ve-integral-alici-devreler-deneyi-foyu-hakkinda"
     ]
   }
 }
