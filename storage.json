@@ -2,6 +2,13 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
+        "title": "2026-2027 Güz Yarıyılı Mazeretli Öğrencilerin Listesi ve Mazeret Sınavı Programı Açıklanmıştır",
+        "date": "22 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
         "title": "Donanım Tanımlama Ödevi - Savunma / Kontrol Duyurusu",
         "date": "18 Aralık",
@@ -14,16 +21,10 @@
         "date": "17 Aralık",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersi-donem-projesi-hakkinda",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/com2005-data-structures-term-project",
-        "title": "COM2005 Data Structures Term Project",
-        "date": "15 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/com2005-data-structures-term-project",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/sinyaller-ve-sistemler-dersi-donem-projesi-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/com2005-data-structures-term-project",
@@ -62,8 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/hayat-basarisi-icin-liderlik",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/hazirlik-ve-birinci-sinif-ogrencilerin-dikkatine",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-a-dersi-hakkinda",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/mesleki-ingilizce-dersi-odevleri-hakkinda-duyurular",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-labi-turev-ve-integral-alici-devreler-deneyi-foyu-hakkinda"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/mesleki-ingilizce-dersi-odevleri-hakkinda-duyurular"
     ]
   }
 }
