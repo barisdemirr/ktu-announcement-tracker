@@ -2,28 +2,30 @@
   "bilgisayar": {
     "last_top_announcements": [
       {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgi-guvenligi-dersi-odev-savunma-saatleri",
+        "title": "Bilgi Güvenliği Dersi Ödev Savunma Saatleri",
+        "date": "25 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgi-guvenligi-dersi-odev-savunma-saatleri",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
+        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgisayar-guvenligi-temelleri-dersi-odev-savunma-saatleri",
+        "title": "Bilgisayar Güvenliği Temellerı Dersi Ödev Savunma Saatleri",
+        "date": "25 Aralık",
+        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgisayar-guvenligi-temelleri-dersi-odev-savunma-saatleri",
+        "department": "Bilgisayar Mühendisliği"
+      },
+      {
         "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-telafi-haftasi-programi-11",
         "title": "Elektronik Lab. Telafi Haftası Programı",
         "date": "24 Aralık",
         "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-telafi-haftasi-programi-11",
         "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
-        "title": "2026-2027 Güz Yarıyılı Mazeretli Öğrencilerin Listesi ve Mazeret Sınavı Programı Açıklanmıştır",
-        "date": "22 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
-        "department": "Bilgisayar Mühendisliği"
-      },
-      {
-        "id": "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
-        "title": "Donanım Tanımlama Ödevi - Savunma / Kontrol Duyurusu",
-        "date": "18 Aralık",
-        "link": "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
-        "department": "Bilgisayar Mühendisliği"
       }
     ],
     "seen_links": [
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgi-guvenligi-dersi-odev-savunma-saatleri",
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/bilgisayar-guvenligi-temelleri-dersi-odev-savunma-saatleri",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/elektronik-lab-telafi-haftasi-programi-11",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/2026-2027-guz-yariyili-mazeretli-ogrencilerin-listesi-ve-mazeret-sinavi-programi-aciklanmistir",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/donanim-tanimlama-odevi-savunma-kontrol-duyurusu",
@@ -61,9 +63,7 @@
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mhn4001-cok-disiplinli-muhendislik-uygulamalari-dersi-gruplari",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/mikroislemciler-lab-beklemeli-calisma-ve-zaman-sinirli-isler-deneyi-ertelenmesi-hakkinda",
       "https://www.ktu.edu.tr/bilgisayar/duyuru/staj-mail-islemleri-hakkinda-duyuru",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/hayat-basarisi-icin-liderlik",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/hazirlik-ve-birinci-sinif-ogrencilerin-dikkatine",
-      "https://www.ktu.edu.tr/bilgisayar/duyuru/programming-i-a-dersi-hakkinda"
+      "https://www.ktu.edu.tr/bilgisayar/duyuru/hayat-basarisi-icin-liderlik"
     ]
   }
 }
